@@ -76,7 +76,19 @@ Shuffle SOAR  -- SHA256 regex extraction
 
 ## Screenshots and Configuration
 
-Screenshots and configuration files to be added — including the AWS / Wazuh setup, Sysmon configuration, custom rule `100002`, Shuffle workflow, VirusTotal enrichment, and TheHive case.
+![page-1](screenshots/page-1.png)
+
+![page-2](screenshots/page-2.png)
+
+![page-3](screenshots/page-3.png)
+
+![page-4](screenshots/page-4.png)
+
+![page-5](screenshots/page-5.png)
+
+![page-6](screenshots/page-6.png)
+
+![page-7](screenshots/page-7.png)
 
 ## Author
 
